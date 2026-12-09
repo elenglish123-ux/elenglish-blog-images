@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>윤아 기말 영어 분석</title>
+<style>
+/* VOICE: 학부모에게 보내는 차분한 학원 성적 리포트
+   IDEA: 학원에서 나눠 주는 개인 성적표 한 장
+   PICTURE: 첫 화면에 큰 점수 띠(97 → 100 가능)와 감점 문항 카드
+   COLOUR/TYPE: 남색 #1f2a5c 바탕 띠, 청록 #127a7a, 금색 #b8902b 강조 · Noto Sans KR + 영어는 Noto Serif
+   LAYOUT: 한 줄 기둥, 휴대폰 우선, 표는 휴대폰에서 카드로 쌓임 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0f1430);--card:light-dark(#ffffff,#182045);--ink:light-dark(#1b2340,#e8ebf6);--mute:light-dark(#5a6280,#a9b0cc);--navy:#1f2a5c;--teal:light-dark(#127a7a,#4fc4c4);--gold:light-dark(#9a7520,#e0b956);--red:light-dark(#c0392b,#ff7b6b);--line:light-dark(#d5daea,#2c3768);--soft:light-dark(#eef1f9,#1d2651);--hit:light-dark(#fff6dc,#2c2a1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR','Malgun Gothic',sans-serif;overflow-x:clip}
+.en{font-family:'Noto Serif','Times New Roman',serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--navy);color:#fff;padding:clamp(26px,5vw,48px) 0 clamp(22px,4vw,40px)}
+header .k{font-size:14px;color:#c9d0ee}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 18px;text-wrap:balance}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.score div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 10px;text-align:center}
+.score b{display:block;font-size:clamp(24px,5vw,34px);line-height:1.1;color:#fff}
+.score .g b{color:#f0cf74}
+.score span{font-size:13px;color:#c9d0ee}
+@media(max-width:600px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{padding:28px 0 8px}
+h2{font-size:22px;line-height:1.3;margin:0 0 12px;text-wrap:balance}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,3vw,24px);margin:12px 0}
+.ans{display:grid;gap:8px}
+.ans p{margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.t-ng{background:light-dark(#fde8e5,#3a1f22);color:var(--red)}
+.t-ok{background:light-dark(#e1f3f3,#163a3e);color:var(--teal)}
+.t-q{background:light-dark(#fbf0d6,#3a321b);color:var(--gold)}
+ul.chk{list-style:none;padding:0;margin:0}
+ul.chk li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+ul.chk li:first-child{border-top:0}
+ul.chk h3{font-size:16px;margin:0 0 2px}
+ul.chk p{margin:0;color:var(--ink)}
+.verdict{border:2px solid var(--gold);background:var(--hit)}
+.quote{border-left:4px solid var(--teal);background:var(--soft);border-radius:0 12px 12px 0;padding:14px 18px}
+.quote p{margin:0 0 6px}
+.copy{margin-top:10px;font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--teal);color:#fff;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.small{font-size:14px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;white-space:nowrap}
+td.n{white-space:nowrap;font-weight:700}
+tr.hit td:last-child{background:var(--hit)}
+.ok{color:var(--teal);font-weight:700}.ng{color:var(--red);font-weight:700}
+.sum li{margin:6px 0}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
+.wq{border-left:5px solid var(--red)}.wq h3{font-size:18px;margin:0 0 4px}.wq .src{background:var(--soft);border-radius:10px;padding:10px 14px;margin:8px 0}.wq p{margin:6px 0}.tip{background:var(--hit);border-radius:10px;padding:10px 14px;font-weight:700;margin-top:8px}.msg{background:var(--soft);border-radius:14px;padding:18px 20px;line-height:1.85}
+</style></head><body>
+<header><div class="wrap">
+<div class="k">엘영어 · 가좌고 1학년 2학기 기말고사(공통영어2) · 2026.12.07</div>
+<h1>윤아에게는 중간과 전혀 다른 모양으로 나온 기말이었어요. 낱말·어법과 바꿔 쓴 선지 찾기를 다지면 돼요</h1>
+<div class="score"><div class="g"><b>55.2점</b><span>기말 점수</span></div><div class=""><b>91.5점</b><span>2학기 중간 점수</span></div><div class=""><b>9문항</b><span>객관식 맞힌 문항(20번 확인 중)</span></div><div class=""><b>22/23</b><span>같은 지문으로 미리 푼 문항</span></div></div>
+</div></header>
+<main class="wrap">
+<section><h2>잘한 점</h2><div class="card">요지·주제·제목 문항(2~5번)을 모두 맞혀 글의 큰 뜻은 잘 잡았어요. 문장 삽입(13번), 요약문(15번), 내용 불일치(10번), 처음 보는 무관한 문장(18번)도 맞혔고, 어려운 어법 모두 고르기(17번)도 정확했어요.</div></section>
+<section><h2>아쉬운 문항, 왜 틀렸을까요</h2><div class="card wq"><h3>1번 · 밑줄 의미 <span class="tag t-ng">3.8점</span></h3><p class="small">23년 11월 31번 · 윤아 ⑤ → 정답 ①</p><p>안경에 맞춰 바뀌었던 눈이 안경을 벗자 <b>원래대로 돌아왔다</b>는 결론을 묻는 문제였어요. 동형에서도 같은 결론을 연습했는데 결론 문장을 놓쳤어요.</p><div class="tip">✔ 밑줄 함의는 글의 마지막 결론 문장과 연결해서 풀어요.</div></div><div class="card wq"><h3>6번 · 글의 순서 <span class="tag t-ng">4.3점</span></h3><p class="small">25년 10월 38번 · 윤아 ④ → 정답 ⑤</p><p>(C) 곤충은 유전으로 정해진 행동 → (B) 인간은 이와 대조적 → (A) 그래서 인간 사회는 다양하다. 동형과 흐름은 같았지만 단락 나누는 곳이 달랐어요.</p><div class="tip">✔ 연결어(In contrast, So)와 지시어(this, such)로 앞뒤를 이어요.</div></div><div class="card wq"><h3>7·8번 · 낱말 쓰임 <span class="tag t-ng">8.6점</span></h3><p class="small">23년 11월 39·34번 · 윤아 ③·① → 정답 ④·③</p><p>7번 <span class="en">consolidate(→erode)</span>, 8번 <span class="en">merely a superior imitation(→inferior)</span> — 둘 다 문맥과 <b>반대말</b>이 들어간 자리예요. 8번은 동형 1회 7번과 같은 자리·같은 merely 단서였어요.</p><div class="tip">✔ merely, only, but 같은 단서 뒤 낱말은 앞 문장과 방향이 맞는지 꼭 확인해요.</div></div><div class="card wq"><h3>9번 · 어법 <span class="tag t-ng">4.5점</span></h3><p class="small">25년 10월 32번 · 정답 ④</p><p><span class="en">becoming → became</span>. 주어 rats의 본동사가 빠진 문장이에요. 동형 18회 서술형 3번에서 같은 문장, 같은 고칠 곳을 풀었던 문제예요.</p><div class="tip">✔ 문장마다 주어와 본동사를 먼저 찾고, 동사가 없으면 -ing를 의심해요.</div></div><div class="card wq"><h3>11·12·14번 · 빈칸·요약문 <span class="tag t-ng">13.1점</span></h3><p class="small">25년 10월 21·29번, 23년 11월 24번</p><p>11번 “없애려던 불평등을 오히려 다시 만든다”, 12번 “현대 식단이 진화의 지혜에서 너무 멀어졌다”, 14번 <span class="en">suppressing / sensitive</span>. 원래 다른 유형이던 지문이 빈칸·요약으로 나왔고, <b>다른 말로 바꾼 정답 선지</b>를 알아보지 못했어요.</p><div class="tip">✔ 정답 선지가 본문 어느 문장을 바꿔 쓴 것인지 짝지어 보는 연습을 해요.</div></div><div class="card wq"><h3>16·19번 · 두 글 함께 읽기 <span class="tag t-ng">8.6점</span></h3><p class="small">25년 10월 30번, 23년 11월 29번 · 윤아 ②·②</p><p>범위 지문 옆에 은행 직원 대화(16번), 쉽게 다시 쓴 글(19번)을 붙인 새 형식이에요. 16번은 <span class="en">exclusively</span>(오직 수익만)처럼 한 단어 차이를, 19번은 <span class="en">consistently(→inconsistently)</span>를 찾아야 했어요.</p><div class="tip">✔ 두 글을 한 문장씩 맞대어 보고, 다른 단어에 동그라미를 쳐요.</div></div></section>
+<section><h2>문항별 분석</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>번호</th><th>배점</th><th>정답</th><th>윤아</th><th>유형</th><th>출처</th><th>엘영어 적중</th></tr></thead><tbody><tr class="hit"><td class="n">1</td><td>3.8</td><td>①</td><td><span class="ng">✗ (⑤)</span></td><td>밑줄 의미</td><td>23년 11월 31번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">2</td><td>3.5</td><td>③</td><td><span class="ok">○</span></td><td>제목</td><td>23년 11월 33번</td><td>거의 그대로 · 7회 2번</td></tr><tr class="hit"><td class="n">3</td><td>3.8</td><td>⑤</td><td><span class="ok">○</span></td><td>주제</td><td>25년 10월 35번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">4</td><td>4.3</td><td>③</td><td><span class="ok">○</span></td><td>요지</td><td>25년 10월 34번</td><td>거의 그대로 · 2회 19번</td></tr><tr class="hit"><td class="n">5</td><td>4.3</td><td>①</td><td><span class="ok">○</span></td><td>요지</td><td>23년 11월 40번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">6</td><td>4.3</td><td>⑤</td><td><span class="ng">✗ (④)</span></td><td>글의 순서</td><td>25년 10월 38번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">7</td><td>4.3</td><td>④</td><td><span class="ng">✗ (③)</span></td><td>낱말 쓰임</td><td>23년 11월 39번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">8</td><td>4.3</td><td>③</td><td><span class="ng">✗ (①)</span></td><td>낱말 쓰임</td><td>23년 11월 34번</td><td>거의 그대로 · 1회 7번(같은 자리)</td></tr><tr class="hit"><td class="n">9</td><td>4.5</td><td>④</td><td><span class="ng">✗</span></td><td>어법</td><td>25년 10월 32번</td><td>거의 그대로 · 18회 서술형 3(같은 문장)</td></tr><tr class="hit"><td class="n">10</td><td>4.5</td><td>④</td><td><span class="ok">○</span></td><td>내용 불일치</td><td>25년 10월 22번</td><td>같은 지문·포인트 일부</td></tr><tr class="hit"><td class="n">11</td><td>4.4</td><td>②</td><td><span class="ng">✗ (③)</span></td><td>빈칸</td><td>25년 10월 21번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">12</td><td>4.3</td><td>⑤</td><td><span class="ng">✗ (③)</span></td><td>빈칸</td><td>25년 10월 29번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">13</td><td>4.2</td><td>②</td><td><span class="ok">○</span></td><td>문장 삽입</td><td>23년 11월 21번</td><td>같은 유형·같은 정답 논리 · 7회 18번</td></tr><tr class="hit"><td class="n">14</td><td>4.4</td><td>①</td><td><span class="ng">✗ (④)</span></td><td>요약문</td><td>23년 11월 24번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">15</td><td>4.4</td><td>②</td><td><span class="ok">○</span></td><td>요약문</td><td>25년 10월 36번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">16</td><td>4.3</td><td>⑤</td><td><span class="ng">✗ (②)</span></td><td>두 글 내용 불일치</td><td>25년 10월 30번</td><td>같은 지문·포인트 일부</td></tr><tr class="hit"><td class="n">17</td><td>4.5</td><td>ⓒ·ⓓ</td><td><span class="ok">○</span></td><td>어법 모두 고르기</td><td>23년 11월 37번</td><td>거의 그대로 · 4회 6번(같은 문장)</td></tr><tr class=""><td class="n">18</td><td>4.1</td><td>③</td><td><span class="ok">○</span></td><td>무관한 문장</td><td>23년 11월 23번</td><td>새 유형(지문은 연습)</td></tr><tr class="hit"><td class="n">19</td><td>4.3</td><td>ⓓ</td><td><span class="ng">✗ (②)</span></td><td>두 글 낱말 쓰임</td><td>23년 11월 29번</td><td>같은 지문·포인트 일부</td></tr><tr class="hit"><td class="n">20</td><td>4.5</td><td>②</td><td><span class="small">확인 중</span></td><td>어법</td><td>25년 10월 41~42번</td><td>같은 지문·포인트 일부</td></tr><tr class="hit"><td class="n">서술 1</td><td>6.0</td><td>보기 15개 영작</td><td><span class="small">확인 중</span></td><td>논술형 영작</td><td>23년 11월 29번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">서술 2</td><td>4.0</td><td>주제문 배열</td><td><span class="small">확인 중</span></td><td>논술형 영작</td><td>25년 10월 40번</td><td>같은 유형·같은 정답 논리</td></tr><tr class="hit"><td class="n">서술 3</td><td>5.0</td><td>빈칸 영작</td><td><span class="small">확인 중</span></td><td>논술형 영작</td><td>25년 10월 41~42번</td><td>같은 지문·포인트 일부</td></tr></tbody></table></div>
+<p class="small">적중은 엘영어 「가좌고1 기말 동형모의고사」 1~20회에서 같은 지문·같은 유형을 찾은 결과예요. 23문항 중 22문항이 미리 푼 지문이었고, 5문항(21.1점)은 동형과 거의 그대로 나왔어요.</p>
+</section>
+<section><h2>선생님이 드리는 말씀</h2><div class="msg">어머님, 윤아 기말고사 준비하느라 정말 애썼어요. 이번 기말은 중간과 문항 모양이 완전히 달라졌어요. 두 글을 함께 읽는 문항과 논술형 15점이 새로 나왔고, 외운 지문도 다른 유형으로 바뀌어 나왔어요. 그래서 중간 91.5점보다 점수가 많이 내려갔지만, 글의 주제·요지를 묻는 문항은 모두 맞혀 기본 독해력은 그대로라는 걸 확인했어요.<br><br>점수는 낱말·어법과 빈칸·요약에서 고르게 잃었어요. 학원에서는 밑줄마다 맞다/틀리다와 근거를 적는 연습, 정답 선지가 본문 어느 문장을 바꿔 쓴 것인지 짝지어 보는 연습, 가좌고 논술형 형식 쓰기를 매주 하겠습니다. 20번과 논술형 세부 점수는 답안지를 확인한 뒤 따로 안내드릴게요. 윤아가 속상해할 수 있으니 집에서 많이 격려해 주세요!</div></section>
+</main>
+<footer><div class="wrap">엘영어 · 시험지 사진의 채점 표시를 기준으로 분석했어요. 학교 정답 발표 전이라 정답은 선생님이 직접 풀어 맞춰 봤어요.</div></footer>
+<script>{for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i].textContent}}</script>
+</body></html>
