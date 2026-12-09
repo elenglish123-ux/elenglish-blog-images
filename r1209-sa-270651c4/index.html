@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서아 기말 영어 분석</title>
+<meta name="claude:search" content="중학교 1학년 영어 기말고사 개인 분석 리포트. 점수 요약, 서술형 감점 문항의 조건별 검토와 재채점 요청 근거, 문항별 정오·유형·출처·학원 자료 적중 표를 보여 준다. 남색과 청록, 금색의 학원 리포트 형식.">
+<style>
+/* VOICE: 학부모에게 보내는 차분한 학원 성적 리포트
+   IDEA: 학원에서 나눠 주는 개인 성적표 한 장
+   PICTURE: 첫 화면에 큰 점수 띠(97 → 100 가능)와 감점 문항 카드
+   COLOUR/TYPE: 남색 #1f2a5c 바탕 띠, 청록 #127a7a, 금색 #b8902b 강조 · Noto Sans KR + 영어는 Noto Serif
+   LAYOUT: 한 줄 기둥, 휴대폰 우선, 표는 휴대폰에서 카드로 쌓임 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0f1430);--card:light-dark(#ffffff,#182045);--ink:light-dark(#1b2340,#e8ebf6);--mute:light-dark(#5a6280,#a9b0cc);--navy:#1f2a5c;--teal:light-dark(#127a7a,#4fc4c4);--gold:light-dark(#9a7520,#e0b956);--red:light-dark(#c0392b,#ff7b6b);--line:light-dark(#d5daea,#2c3768);--soft:light-dark(#eef1f9,#1d2651);--hit:light-dark(#fff6dc,#2c2a1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR','Malgun Gothic',sans-serif;overflow-x:clip}
+.en{font-family:'Noto Serif','Times New Roman',serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--navy);color:#fff;padding:clamp(26px,5vw,48px) 0 clamp(22px,4vw,40px)}
+header .k{font-size:14px;color:#c9d0ee}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 18px;text-wrap:balance}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.score div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 10px;text-align:center}
+.score b{display:block;font-size:clamp(24px,5vw,34px);line-height:1.1;color:#fff}
+.score .g b{color:#f0cf74}
+.score span{font-size:13px;color:#c9d0ee}
+@media(max-width:600px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{padding:28px 0 8px}
+h2{font-size:22px;line-height:1.3;margin:0 0 12px;text-wrap:balance}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,3vw,24px);margin:12px 0}
+.ans{display:grid;gap:8px}
+.ans p{margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.t-ng{background:light-dark(#fde8e5,#3a1f22);color:var(--red)}
+.t-ok{background:light-dark(#e1f3f3,#163a3e);color:var(--teal)}
+.t-q{background:light-dark(#fbf0d6,#3a321b);color:var(--gold)}
+ul.chk{list-style:none;padding:0;margin:0}
+ul.chk li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+ul.chk li:first-child{border-top:0}
+ul.chk h3{font-size:16px;margin:0 0 2px}
+ul.chk p{margin:0;color:var(--ink)}
+.verdict{border:2px solid var(--gold);background:var(--hit)}
+.quote{border-left:4px solid var(--teal);background:var(--soft);border-radius:0 12px 12px 0;padding:14px 18px}
+.quote p{margin:0 0 6px}
+.copy{margin-top:10px;font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--teal);color:#fff;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.small{font-size:14px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;white-space:nowrap}
+td.n{white-space:nowrap;font-weight:700}
+tr.hit td:last-child{background:var(--hit)}
+.ok{color:var(--teal);font-weight:700}.ng{color:var(--red);font-weight:700}
+.sum li{margin:6px 0}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<header><div class="wrap">
+<div class="k">엘영어 · 송산중 1학년 2학기 2차 지필평가(영어) · 2026.12.09</div>
+<h1>서아는 선택형 만점, 논술형 3점 감점은 재채점을 요청할 만해요</h1>
+<div class="score">
+<div><b>97점</b><span>현재 점수</span></div>
+<div><b>24/24</b><span>선택형 90/90점</span></div>
+<div><b>7/10</b><span>논술형 1번 (A) −3</span></div>
+<div class="g"><b>100점</b><span>재채점 인정 시</span></div>
+</div>
+</div></header>
+
+<main class="wrap">
+
+<section>
+<h2>감점된 문항: 논술형 1번 (A)</h2>
+<div class="card ans">
+<p><b>문제</b> 말하기 금지 표지 그림을 보고, <b>주어진 단어 speak를 사용하여</b> 허락을 구하고 답하는 대화를 완성하시오. [총 5점: (A) 3점, (B) 2점]</p>
+<p class="en">A: Excuse me. ___(A)___?<br>B: Sorry, ___(B)___. Look at the sign.<br>A: Oh, I see. I'll be quiet. &nbsp;B: Thank you.</p>
+<p><b>서아 답</b> (A) <span class="en">can I speak in here</span> <span class="tag t-ng">3점 감점</span> &nbsp; (B) <span class="en">but You can't</span> <span class="tag t-ok">2점 인정</span></p>
+<p class="small">예상 모범답안: <span class="en">Can(May) I speak here?</span> / <span class="en">but you can't</span> (교과서 5과 허락 구하기·거절 표현)</p>
+</div>
+
+<div class="card">
+<ul class="chk">
+<li><span class="tag t-ok">충족</span><div><h3>주어진 단어 speak 사용</h3><p>조동사 can 뒤에 동사원형 speak를 바르게 썼어요.</p></div></li>
+<li><span class="tag t-ok">충족</span><div><h3>허락을 구하는 말</h3><p><span class="en">Can I + 동사원형 ~?</span>은 교과서 허락 구하기 표현이에요. 학교가 정답으로 인정한 (B) <span class="en">but you can't</span>와도 짝이 맞아요.</p></div></li>
+<li><span class="tag t-ok">충족</span><div><h3>대화 흐름</h3><p class="en">Can I speak in here? → Sorry, but you can't. Look at the sign. → I'll be quiet.</p></div></li>
+<li><span class="tag t-ok">맞음</span><div><h3>어법: in here</h3><p>here는 in·out·from·near 같은 전치사 뒤에 올 수 있어요. <span class="en">in here</span>는 "여기 안에서"라는 뜻의 표준 영어 표현이에요. <b>이번 시험지 1번 대화(교과서 5과)에도 <span class="en">"It's a little dark in here."</span>가 그대로 나와요.</b></p></div></li>
+<li><span class="tag t-ok">없음</span><div><h3>단어 수·형식 조건</h3><p>문제에 단어 수 제한이 없었어요. 물음표는 빈칸 뒤에 이미 인쇄되어 있어요.</p></div></li>
+<li><span class="tag t-q">확인</span><div><h3>첫 글자 대소문자</h3><p>첫 글자가 소문자 <span class="en">can</span>으로 보여요. 하지만 같은 문항 (B)에서는 문장 가운데에 대문자 <span class="en">You</span>를 쓴 답도 만점을 받았어요. 대소문자를 감점하더라도 보통 부분 감점이라, 3점 전부를 깎을 이유는 아니에요.</p></div></li>
+</ul>
+</div>
+
+<div class="card verdict">
+<b>판단</b> 서아 답은 문제 조건을 모두 지켰고 어법상 틀린 곳이 없어요. 모범답안보다 <span class="en">in</span> 한 단어가 더 있을 뿐 뜻도 같아요. 3점 전부 인정을 요청할 만하고, 최소한 부분 점수는 받을 수 있다고 봐요. 요청하기 전에 학교 채점 기준표에 대소문자 감점 규칙이나 꼭 들어가야 하는 단어가 있는지 먼저 확인해 주세요.
+</div>
+
+<h2 style="margin-top:22px">재채점 요청 근거 문장</h2>
+<div class="quote" id="req">
+<p>2학기 2차 지필평가 영어 논술형 1번 (A)에 대해 재채점을 요청드립니다.</p>
+<p>학생은 (A)에 "Can I speak in here?"라고 답했습니다.</p>
+<p>① 문제 조건인 주어진 단어 speak를 사용했습니다.</p>
+<p>② 교과서 5과의 허락 구하기 표현 "Can(May) I + 동사원형 ~?"을 정확히 썼습니다. 정답으로 인정된 (B) "but you can't"와도 짝이 맞습니다.</p>
+<p>③ "in here"는 부사 here 앞에 전치사 in이 온 표준 영어 표현으로, "여기 안에서"라는 뜻입니다. 영영사전 here 항목에도 실린 쓰임이며, 이번 시험지 1번 대화문(교과서 5과)에도 "It's a little dark in here."로 나옵니다.</p>
+<p>④ 문제에 단어 수나 표현 제한 조건이 없었습니다.</p>
+<p>따라서 모범답안 "Can I speak here?"와 뜻이 같고 어법상 오류가 없으므로, 정답으로 인정해 주시기를 요청드립니다.</p>
+</div>
+<button class="copy" id="cp" type="button">근거 문장 복사</button>
+<p class="small">대소문자를 이유로 들면: "같은 문항 (B)에서 문장 가운데 대문자(You)를 쓴 답도 만점으로 인정되었으므로, 대소문자를 이유로 (A) 3점을 모두 감점하는 것은 채점 기준이 일관되지 않습니다."</p>
+</section>
+
+<section>
+<h2>문항별 분석</h2>
+<p class="small">노란 칸은 엘영어 시험대비 자료(동형 모의고사·문법 세트·비밀노트)에 같은 소재·같은 유형으로 나온 문항이에요.</p>
+<table class="stack">
+<thead><tr><th>번호</th><th>정오</th><th>유형</th><th>출처</th><th>엘영어 적중</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</section>
+
+<section>
+<h2>정리</h2>
+<div class="card"><ul class="sum">
+<li><b>선택형은 만점이에요(24/24).</b> 가장 어려운 5점 문항(어법, 흐름, 답할 수 없는 질문)도 모두 맞혔어요.</li>
+<li>전에 틀렸던 함정이 이번 시험에도 나왔는데 다 피했어요. <b>3번</b>(enjoy to / promise -ing / plan -ing)과 <b>7번</b>(to부정사 쓰임 구별)이에요.</li>
+<li><b>적중:</b> 26문항 중 23문항이 엘영어 자료에 같은 소재·같은 유형으로 나왔어요. 처음 보는 유형은 5번, 13번, 23번 세 문항이었어요.</li>
+<li>다음 시험에서는 <b>문장 첫 글자 대문자</b>와 <b>가장 짧고 정확한 형태로 쓰기</b>(Can I speak here?)를 같이 연습할게요.</li>
+</ul></div>
+</section>
+</main>
+<footer><div class="wrap">엘영어 · 시험지 사진에 표시된 채점을 기준으로 분석했어요. 재채점 결과는 학교 판단에 따라 달라질 수 있어요.</div></footer>
+
+<script>{
+const R=[
+['1','O','흐름상 어색한 말(use the flash)','5과 대화문(미술관 Sunflowers)','동형 모의고사 여러 회차(같은 대화)'],
+['2','O','답할 수 있는 질문','5과 대화문','기본 1회 10번(같은 대화 질문)'],
+['3','O','어법: to부정사·동명사 목적어','6과 문법','12/5 실전 모의고사 3번, 문법집중 1회 3번'],
+['4','O','흐름상 어색한 말(e-books are heavier)','8과 대화문(전자책)','같은 대화 19개 회차'],
+['5','O','우리말 → 영어(How about buying ~?)','8과 대화문 변형',''],
+['6','O','대화 순서 배열','6과 대화문(플로깅)','송산중1 실전 모의고사 7번'],
+['7','O','to부정사 쓰임 구별(To create)','7과 본문·문법','기본 2회 6번'],
+['8','O','답할 수 없는 질문','7과 본문','7과 본문 거의 모든 회차'],
+['9','O','빈칸(when / about / In fact)','5과 본문','기본 4회 11번 빈칸'],
+['10','O','내용 불일치','5과 본문','12/5 실전 모의고사 14번(smallest)'],
+['11','O','영작(There was also a wheelchair…)','5과 본문 · There is/are','같은 문장 24개 회차'],
+['12','O','어색한 대화(요청과 답)','6과 대화문','기본 1회 13번'],
+['13','O','단어 관계(반의어)','어휘',''],
+['14','O','제목','6과 본문','송산중1 실전 모의고사 16번'],
+['15','O','내용 불일치','6과 본문','같은 본문 32개 회차'],
+['16','O','표 보고 비교급·최상급','5과 문법(로봇 표)','문법집중 1회 19번(the cheapest)'],
+['17','O','내용 일치','7과 본문','기본 3회 16번·5회 19번'],
+['18','O','빈칸 부적절한 말','7과 본문','같은 문장 28개 회차'],
+['19','O','시간·요일·날짜·날씨','8과 문법 비인칭 it','8과 문법 세트 12번'],
+['20','O','수여동사 어법','8과 문법','8과 문법 세트 14·16번'],
+['21','O','빈칸(What do you think about ~?)','8과 대화문','비밀노트 8과 대화문'],
+['22','O','내용 일치','8과 대화문','비밀노트 8과 대화문'],
+['23','O','like 쓰임(~처럼)','7과 대화문',''],
+['24','O','내용 일치','7과 대화문','비밀노트 7과 대화문'],
+['논술 1','2/5','허락 구하기 대화 완성','5과 대화문','동형 3·4회 논술형 1번, 서술형 1회 1번'],
+['논술 2','5/5','Because로 이유 답하기','6과 대화문 변형','기본 1회 13번, 비밀노트 8과 서술형']];
+const e=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('rows').innerHTML=R.map(r=>`<tr class="${r[4]?'hit':''}"><td class="n">${e(r[0])}</td><td class="${r[1]==='2/5'?'ng':'ok'}">${e(r[1])}</td><td>${e(r[2])}</td><td>${e(r[3])}</td><td>${e(r[4]||'새 유형')}</td></tr>`).join('');
+const b=document.getElementById('cp');
+b.addEventListener('click',async()=>{const t=[...document.querySelectorAll('#req p')].map(p=>p.textContent).join('\n');try{await navigator.clipboard.writeText(t);b.textContent='복사했어요'}catch(_){b.textContent='길게 눌러 직접 복사해 주세요'}setTimeout(()=>b.textContent='근거 문장 복사',2500)});
+}</script>
+</body></html>
