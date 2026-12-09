@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>유찬 기말 영어 분석</title>
+<meta name="claude:search" content="중학교 2학년 영어 기말고사 개인 분석 리포트. 점수 요약, 틀린 문항별 원인과 학습 팁, 25문항의 정오·유형·출처·학원 자료 적중 표, 선생님이 학부모에게 드리는 말을 보여 준다. 남색과 청록, 금색의 학원 성적표 형식.">
+<style>
+/* VOICE: 학부모에게 보내는 차분한 학원 성적 리포트
+   IDEA: 학원에서 나눠 주는 개인 성적표 한 장 (송산중2)
+   PICTURE: 첫 화면에 큰 점수 띠(97 → 100 가능)와 감점 문항 카드
+   COLOUR/TYPE: 남색 #1f2a5c 바탕 띠, 청록 #127a7a, 금색 #b8902b 강조 · Noto Sans KR + 영어는 Noto Serif
+   LAYOUT: 한 줄 기둥, 휴대폰 우선, 표는 휴대폰에서 카드로 쌓임 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0f1430);--card:light-dark(#ffffff,#182045);--ink:light-dark(#1b2340,#e8ebf6);--mute:light-dark(#5a6280,#a9b0cc);--navy:#1f2a5c;--teal:light-dark(#127a7a,#4fc4c4);--gold:light-dark(#9a7520,#e0b956);--red:light-dark(#c0392b,#ff7b6b);--line:light-dark(#d5daea,#2c3768);--soft:light-dark(#eef1f9,#1d2651);--hit:light-dark(#fff6dc,#2c2a1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR','Malgun Gothic',sans-serif;overflow-x:clip}
+.en{font-family:'Noto Serif','Times New Roman',serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--navy);color:#fff;padding:clamp(26px,5vw,48px) 0 clamp(22px,4vw,40px)}
+header .k{font-size:14px;color:#c9d0ee}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 18px;text-wrap:balance}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.score div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 10px;text-align:center}
+.score b{display:block;font-size:clamp(24px,5vw,34px);line-height:1.1;color:#fff}
+.score .g b{color:#f0cf74}
+.score span{font-size:13px;color:#c9d0ee}
+@media(max-width:600px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{padding:28px 0 8px}
+h2{font-size:22px;line-height:1.3;margin:0 0 12px;text-wrap:balance}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,3vw,24px);margin:12px 0}
+.ans{display:grid;gap:8px}
+.ans p{margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.t-ng{background:light-dark(#fde8e5,#3a1f22);color:var(--red)}
+.t-ok{background:light-dark(#e1f3f3,#163a3e);color:var(--teal)}
+.t-q{background:light-dark(#fbf0d6,#3a321b);color:var(--gold)}
+ul.chk{list-style:none;padding:0;margin:0}
+ul.chk li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+ul.chk li:first-child{border-top:0}
+ul.chk h3{font-size:16px;margin:0 0 2px}
+ul.chk p{margin:0;color:var(--ink)}
+.verdict{border:2px solid var(--gold);background:var(--hit)}
+.quote{border-left:4px solid var(--teal);background:var(--soft);border-radius:0 12px 12px 0;padding:14px 18px}
+.quote p{margin:0 0 6px}
+.copy{margin-top:10px;font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--teal);color:#fff;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.small{font-size:14px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;white-space:nowrap}
+td.n{white-space:nowrap;font-weight:700}
+tr.hit td:last-child{background:var(--hit)}
+.ok{color:var(--teal);font-weight:700}.ng{color:var(--red);font-weight:700}
+.sum li{margin:6px 0}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
+.wq{border-left:5px solid var(--red)}.wq h3{font-size:18px;margin:0 0 4px}.wq .src{background:var(--soft);border-radius:10px;padding:10px 14px;margin:8px 0}.wq p{margin:6px 0}.tip{background:var(--hit);border-radius:10px;padding:10px 14px;font-weight:700;margin-top:8px}.msg{background:var(--soft);border-radius:14px;padding:18px 20px;line-height:1.85}
+</style></head><body>
+<header><div class="wrap">
+<div class="k">엘영어 · 송산중 2학년 2학기 2차 정기시험(영어) · 2026.12.09</div>
+<h1>유찬이는 25문항을 모두 맞혀 100점이에요</h1>
+<div class="score"><div class="g"><b>100점</b><span>25문항 모두 정답</span></div><div class=""><b>5/5</b><span>5점 문항 모두 정답</span></div><div class=""><b>37점</b><span>외부지문 배점, 모두 정답</span></div><div class=""><b>24/25</b><span>엘영어 자료 적중 문항</span></div></div>
+</div></header>
+<main class="wrap">
+<section><h2>잘한 점</h2><div class="card">헷갈리기 쉬운 답할 수 있는·없는 질문(4·13·23번), 현재완료 함정(6번), 처음 나온 문단 소제목(17번)까지 다 맞혔어요. 이번 시험은 외부지문(명언·에세이·나비 효과·브래드버리)에서 9문항 37점이 나와 교과서 본문보다 비중이 컸는데, 외부지문 문제도 전부 맞혔어요.</div></section>
+
+<section><h2>문항별 분석</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>번호</th><th>배점</th><th>정답</th><th>유찬</th><th>유형</th><th>출처</th><th>엘영어 적중</th></tr></thead><tbody><tr class="hit"><td class="n">1</td><td>4</td><td>⑤</td><td><span class="ok">○</span></td><td>영영풀이 옳은 것(있는 대로)</td><td>7·8과 어휘</td><td>시험대비 책 어휘 문제, roar 27개 회차</td></tr><tr class="hit"><td class="n">2</td><td>3</td><td>③</td><td><span class="ok">○</span></td><td>우리말 영작 옳은 것(있는 대로)</td><td>7과 It ~ for/of · 8과 -thing+형용사</td><td>동형 8회 같은 유형</td></tr><tr class="hit"><td class="n">3</td><td>4</td><td>③</td><td><span class="ok">○</span></td><td>밑줄 어휘 쓰임(있는 대로)</td><td>7·8과 어휘</td><td>동형 3회 같은 유형(doesn&#x27;t matter·hardly sets)</td></tr><tr class="hit"><td class="n">4</td><td>4</td><td>②</td><td><span class="ok">○</span></td><td>답할 수 있는 질문(있는 대로)</td><td>7과 대화문(불꽃놀이)</td><td>실전모의고사 1회 같은 대화·같은 질문</td></tr><tr class="hit"><td class="n">5</td><td>3</td><td>④</td><td><span class="ok">○</span></td><td>대화 빈칸에 어색한 말</td><td>7과 대화문(꽃)</td><td>시험대비 책 7과 같은 대화</td></tr><tr class="hit"><td class="n">6</td><td>4</td><td>④</td><td><span class="ok">○</span></td><td>어법 옳은 것(현재완료)</td><td>8과 문법</td><td>문법집중 1회·동형 3·8·12회 When have you ~?</td></tr><tr class="hit"><td class="n">7</td><td>4</td><td>⑤</td><td><span class="ok">○</span></td><td>고민에 맞는 조언(명언)</td><td>외부지문 명언</td><td>명언 보기 23개 회차</td></tr><tr class="hit"><td class="n">8</td><td>4</td><td>⑤</td><td><span class="ok">○</span></td><td>제목</td><td>외부지문 에세이(로미오와 줄리엣)</td><td>비밀노트 제목 Hasty Passion, Not True Love</td></tr><tr class="hit"><td class="n">9</td><td>4</td><td>③</td><td><span class="ok">○</span></td><td>어법 바르게 고치기</td><td>외부지문 에세이</td><td>have known 29개 회차</td></tr><tr class="hit"><td class="n">10</td><td>5</td><td>③</td><td><span class="ok">○</span></td><td>빈칸에 들어갈 수 없는 말</td><td>외부지문 에세이</td><td>true love requires … 24개 회차</td></tr><tr class="hit"><td class="n">11</td><td>4</td><td>④</td><td><span class="ok">○</span></td><td>한글 내용 일치</td><td>7과 본문(세계의 축제)</td><td>Fur Rondy 29개 회차</td></tr><tr class="hit"><td class="n">12</td><td>4</td><td>⑤</td><td><span class="ok">○</span></td><td>공통 제목으로 어색한 것</td><td>7과 본문</td><td>Around the World 5개 회차</td></tr><tr class="hit"><td class="n">13</td><td>5</td><td>①</td><td><span class="ok">○</span></td><td>답할 수 있는 질문(있는 대로)</td><td>7과 본문</td><td>Midsummer·Reindeer 28개 회차</td></tr><tr class="hit"><td class="n">14</td><td>4</td><td>①</td><td><span class="ok">○</span></td><td>우리말 영작 ★ 자리</td><td>7과 본문</td><td>They call this day the Day of the Dead 26개 회차</td></tr><tr class="hit"><td class="n">15</td><td>3</td><td>②</td><td><span class="ok">○</span></td><td>어휘 뜻 옳은 것(있는 대로)</td><td>7과 본문</td><td>hardly sets·dress up like 26개 회차</td></tr><tr class="hit"><td class="n">16</td><td>4</td><td>②</td><td><span class="ok">○</span></td><td>문단 순서</td><td>8과 본문(A Sound of Thunder)</td><td>순서 문제 20개 회차</td></tr><tr class=""><td class="n">17</td><td>4</td><td>③</td><td><span class="ok">○</span></td><td>문단 소제목</td><td>8과 본문</td><td>새 유형</td></tr><tr class="hit"><td class="n">18</td><td>4</td><td>④</td><td><span class="ok">○</span></td><td>가리키는 대상(있는 대로)</td><td>8과 본문</td><td>기본 2회·동형 2·3·5·9·19회</td></tr><tr class="hit"><td class="n">19</td><td>4</td><td>②</td><td><span class="ok">○</span></td><td>내용 일치(보기 고르기)</td><td>8과 본문</td><td>Mr. Keith·dinosaur 27개 회차</td></tr><tr class="hit"><td class="n">20</td><td>5</td><td>①</td><td><span class="ok">○</span></td><td>요약문 빈칸 (A)~(C)</td><td>8과 본문</td><td>요약문 20개 회차</td></tr><tr class="hit"><td class="n">21</td><td>3</td><td>②</td><td><span class="ok">○</span></td><td>문장 삽입</td><td>More Reading 나비 효과</td><td>같은 문장 27개 회차</td></tr><tr class="hit"><td class="n">22</td><td>4</td><td>①</td><td><span class="ok">○</span></td><td>문맥상 자연스러운 어휘</td><td>More Reading 나비 효과</td><td>동형 18회 insensitive 보기</td></tr><tr class="hit"><td class="n">23</td><td>5</td><td>⑤</td><td><span class="ok">○</span></td><td>답할 수 없는 질문</td><td>More Reading 나비 효과</td><td>Lorenz 28개 회차</td></tr><tr class="hit"><td class="n">24</td><td>3</td><td>④</td><td><span class="ok">○</span></td><td>한글 내용 일치</td><td>More Reading 브래드버리</td><td>Waukegan·National Medal 25개 회차</td></tr><tr class="hit"><td class="n">25</td><td>5</td><td>③</td><td><span class="ok">○</span></td><td>인터뷰 빈칸 (A)~(C)</td><td>More Reading 브래드버리</td><td>실전 1회 15번 가상 인터뷰</td></tr></tbody></table></div>
+<p class="small">적중은 엘영어 「중2 기말 동형모고」(동형 1~20회·기본 1~5회·문법집중·실전), 「송산중2 시험대비 책」, 「송산중2 비밀노트」에서 같은 지문·같은 유형을 찾은 결과예요. ‘N개 회차’는 그 문장이 들어간 동형모고 회차 수예요.</p>
+</section>
+<section><h2>선생님이 드리는 말씀</h2><div class="msg">어머님, 유찬이가 이번 기말고사에서 100점을 받았어요. 외부지문까지 범위가 넓고 ‘있는 대로 고르기’처럼 까다로운 문항이 많았는데, 하나도 놓치지 않았어요. 꾸준히 숙제하고 보기를 하나하나 확인한 습관 덕분이에요.<br><br>이제 중3 영어를 준비할 시기예요. 학원에서는 중3 문법과 긴 지문 읽기를 미리 다져서, 지금 실력을 그대로 이어 갈 수 있게 도와줄게요. 집에서도 많이 칭찬해 주세요!</div></section>
+</main>
+<footer><div class="wrap">엘영어 · 시험지 사진의 채점 표시를 기준으로 분석했어요. 정답은 선생님이 직접 풀어 맞춰 봤어요.</div></footer>
+<script>{for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i].textContent}}</script>
+</body></html>
