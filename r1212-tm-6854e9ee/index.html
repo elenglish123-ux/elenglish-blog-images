@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>태민 기말 영어 분석</title>
+<style>
+/* VOICE: 학부모에게 보내는 차분한 학원 성적 리포트
+   IDEA: 학원에서 나눠 주는 개인 성적표 한 장
+   PICTURE: 첫 화면에 큰 점수 띠(42점)와 틀린 이유 네 가지
+   COLOUR/TYPE: 남색 #1f2a5c 바탕 띠, 청록 #127a7a, 금색 #b8902b 강조 · Noto Sans KR + 영어는 Noto Serif
+   LAYOUT: 한 줄 기둥, 휴대폰 우선, 표는 휴대폰에서 카드로 쌓임 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#0f1430);--card:light-dark(#ffffff,#182045);--ink:light-dark(#1b2340,#e8ebf6);--mute:light-dark(#5a6280,#a9b0cc);--navy:#1f2a5c;--teal:light-dark(#127a7a,#4fc4c4);--gold:light-dark(#9a7520,#e0b956);--red:light-dark(#c0392b,#ff7b6b);--line:light-dark(#d5daea,#2c3768);--soft:light-dark(#eef1f9,#1d2651);--hit:light-dark(#fff6dc,#2c2a1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR','Malgun Gothic',sans-serif;overflow-x:clip}
+.en{font-family:'Noto Serif','Times New Roman',serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--navy);color:#fff;padding:clamp(26px,5vw,48px) 0 clamp(22px,4vw,40px)}
+header .k{font-size:14px;color:#c9d0ee}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:6px 0 18px;text-wrap:balance}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.score div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 10px;text-align:center}
+.score b{display:block;font-size:clamp(24px,5vw,34px);line-height:1.1;color:#fff}
+.score .g b{color:#f0cf74}
+.score span{font-size:13px;color:#c9d0ee}
+@media(max-width:600px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{padding:28px 0 8px}
+h2{font-size:22px;line-height:1.3;margin:0 0 12px;text-wrap:balance}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,3vw,24px);margin:12px 0}
+.ans{display:grid;gap:8px}
+.ans p{margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.t-ng{background:light-dark(#fde8e5,#3a1f22);color:var(--red)}
+.t-ok{background:light-dark(#e1f3f3,#163a3e);color:var(--teal)}
+.t-q{background:light-dark(#fbf0d6,#3a321b);color:var(--gold)}
+ul.chk{list-style:none;padding:0;margin:0}
+ul.chk li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+ul.chk li:first-child{border-top:0}
+ul.chk h3{font-size:16px;margin:0 0 2px}
+ul.chk p{margin:0;color:var(--ink)}
+.verdict{border:2px solid var(--gold);background:var(--hit)}
+.quote{border-left:4px solid var(--teal);background:var(--soft);border-radius:0 12px 12px 0;padding:14px 18px}
+.quote p{margin:0 0 6px}
+.copy{margin-top:10px;font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--teal);color:#fff;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.small{font-size:14px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;white-space:nowrap}
+td.n{white-space:nowrap;font-weight:700}
+tr.hit td:last-child{background:var(--hit)}
+.ok{color:var(--teal);font-weight:700}.ng{color:var(--red);font-weight:700}
+.sum li{margin:6px 0}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header><div class="wrap">
+<div class="k">엘영어 · 송산중 1학년 2학기 2차 지필평가(영어) · 2026.12.09</div>
+<h1>태민이는 42점, 본문 확인과 문법 적용을 다지면 점수가 크게 오를 수 있어요</h1>
+<div class="score">
+<div><b>42점</b><span>시험 점수</span></div>
+<div><b>11/24</b><span>선택형 42/90점</span></div>
+<div><b>0/10</b><span>논술형</span></div>
+<div class="g"><b>+24점</b><span>본문 확인으로 잡을 점수</span></div>
+</div></div></header>
+<main class="wrap">
+<section><h2>틀린 이유는 네 가지예요</h2><div class="card"><ul class="chk"><li><span class="tag t-q">14점</span><div><h3>① 교과서 문법이 아직 흔들려요</h3><p>5과 There was ~ 어순·비교급, 7과 to부정사 쓰임, 8과 수여동사를 문제에 적용하지 못했어요. <span class="small">(7·11·16·20번 · 14점)</span></p></div></li><li><span class="tag t-q">7점</span><div><h3>② 대화 흐름과 표현</h3><p>제안하기(How about -ing), 순서 배열에서 Yes/No가 어느 말에 대한 대답인지 연결하지 못했어요. <span class="small">(5·6번 · 7점)</span></p></div></li><li><span class="tag t-q">24점</span><div><h3>③ 본문 확인 없이 느낌으로 고르기</h3><p>일치·불일치, 답할 수 있는 질문에서 본문 문장을 찾아 대조하지 않았고, "않은"·"없는" 같은 조건도 놓쳤어요. <span class="small">(2·8·15·18·22·24번 · 24점)</span></p></div></li><li><span class="tag t-q">10점</span><div><h3>④ 서술형 문장 만들기 기초</h3><p>be동사와 일반동사를 같이 쓰고, 질문과 관계없는 문장을 옮겨 썼어요. <span class="small">(논술형 1·2 · 10점 · 13번 어휘 3점)</span></p></div></li></ul></div>
+<div class="card verdict"><b>잘한 점</b> 3번(5점) 어법 문제와 4번(5점) 흐름 문제처럼 배점이 큰 문항을 맞혔어요. 5과 본문(9·10번), 6과 본문 제목(14번), 7과 본문 일치(17번), 8과 비인칭 it(19번)과 대화문 빈칸(21번), like 쓰임(23번)도 맞혔어요.</div></section>
+<section><h2>틀린 문항별 분석</h2><div class="card"><ul class="chk"><li><span class="tag t-ng">2번</span><div><h3>답할 수 있는 질문 <span class="small">(4점 · 태민 ① → 정답 ②)</span></h3><p>대화에 "my favorite painting"은 나오지만 좋아하는 <b>이유</b>는 없어요. 다음에 볼 그림이 Monet의 그림이라는 건 나와서 ②가 답이에요.</p></div></li><li><span class="tag t-ng">5번</span><div><h3>우리말 → 영어(제안하기) <span class="small">(3점 · 태민 ① → 정답 ③)</span></h3><p>"대신 전자책을 사는 거 어때?"는 제안하는 말이라 <span class="en">How about + -ing</span>를 써야 해요. ①은 "대신 뭘 샀니?"라는 뜻이에요.</p></div></li><li><span class="tag t-ng">6번</span><div><h3>대화 순서 배열 <span class="small">(4점 · 태민 ⑤ → 정답 ④)</span></h3><p>(D) "Yes. We plog together…"의 Yes는 (C) "So you're a member of a plogging club."에 대한 대답이에요. 그래서 (C)가 (D)보다 먼저 와요.</p></div></li><li><span class="tag t-ng">7번</span><div><h3>to부정사 쓰임 구별 <span class="small">(4점 · 태민 ③ → 정답 ②)</span></h3><p>(A) <span class="en">To create a better story</span>는 문장 맨 앞에 있지만 "더 좋은 이야기를 만들기 <b>위해서</b>"(목적)라는 뜻이에요. 모양만 보고 주어로 쓰인 ③ To learn을 골랐어요.</p></div></li><li><span class="tag t-ng">8번</span><div><h3>답할 수 없는 질문 <span class="small">(5점 · 태민 ④ → 정답 ①)</span></h3><p>④ Emma가 책을 많이 읽는 이유는 본문에 나와요(Storytelling skills are important…, so I read a lot). Jennifer가 <b>언제</b> 훈련을 시작했는지(①)는 나오지 않아요.</p></div></li><li><span class="tag t-ng">11번</span><div><h3>영작 어순(There was also ~) <span class="small">(3점 · 태민 ③ → 정답 ①)</span></h3><p><span class="en">There was also <b>a</b> wheelchair near the painting.</span> also 바로 뒤에는 관사 a가 와요. There + be + 명사 + 장소 어순이에요.</p></div></li><li><span class="tag t-ng">13번</span><div><h3>단어 관계(반의어) <span class="small">(3점 · 태민 ④ → 정답 ①)</span></h3><p>보기 after–before와 ②~⑤는 반대말이에요. ① start–begin만 <b>같은 뜻</b>이에요. ④ same–different도 반대말이에요.</p></div></li><li><span class="tag t-ng">15번</span><div><h3>내용 불일치 <span class="small">(4점 · 태민 ④ → 정답 ③)</span></h3><p>④는 본문 "I don't think that the bag looks perfect. I guess it's all right."와 일치해요. Domingo는 새 가방을 사지 않고 고쳐 썼으니 ③이 틀린 내용이에요.</p></div></li><li><span class="tag t-ng">16번</span><div><h3>표 보고 비교급·최상급 <span class="small">(4점 · 태민 ① → 정답 ⑤)</span></h3><p>Spino는 40cm, Ping은 30cm라 Spino가 더 커요. 표에서 숫자를 비교하지 않고 골랐어요. Ping이 $100로 가장 싸서 ⑤가 답이에요.</p></div></li><li><span class="tag t-ng">18번</span><div><h3>빈칸에 적절하지 않은 말 <span class="small">(3점 · 태민 ① → 정답 ②)</span></h3><p>① find는 본문에 실제로 들어가는 말이에요. 문제의 "적절하지 <b>않은</b>"을 놓쳤어요. delete(삭제하다)가 답이에요.</p></div></li><li><span class="tag t-ng">20번</span><div><h3>수여동사 어법 <span class="small">(3점 · 태민 ① → 정답 ⑤)</span></h3><p>a는 <span class="en">gave <b>him</b></span>(목적격)이어야 하고, b는 <span class="en">made <b>me</b> a cake</span> / <span class="en">made a cake <b>for</b> me</span>여야 해요. c, d가 맞는 문장이에요.</p></div></li><li><span class="tag t-ng">22번</span><div><h3>내용 일치 <span class="small">(4점 · 태민 ③ → 정답 ①)</span></h3><p>소년은 "I don't enjoy cleaning my room, either."라고 했어요. 청소 로봇이 유용해서 하나 갖고 싶다는 ①이 맞아요.</p></div></li><li><span class="tag t-ng">24번</span><div><h3>내용 일치 <span class="small">(4점 · 태민 ⑤ → 정답 ③)</span></h3><p>Jiho가 "먼저 비행기를 타 보고 그다음에 같이 만들어 보자"고 했어요. ⑤는 순서가 반대예요. Lucy가 언젠가 자기 비행기를 만들고 싶다는 ③이 맞아요.</p></div></li></ul></div></section>
+<section><h2>논술형 검토</h2><div class="card ans"><p><b>논술형 1</b> <span class="small">허락 구하기 대화 완성(speak 사용) · 5과 대화문 · 5점</span></p><p><b>태민 답</b> <span class="en">(A) I am speak talk (with) the phone &nbsp; (B) NO I am</span> <span class="tag t-ng">0점</span></p><p><b>예시 답</b> <span class="en">(A) Can(May) I speak here? &nbsp; (B) but you can't</span></p><p>be동사(am)와 일반동사(speak)를 한 문장에 같이 썼고, 허락을 구하는 의문문(Can I ~?)이 아니에요. (B)도 거절하는 말이 아니라서 문법·조건상 인정될 여지는 없어요.</p></div><div class="card ans"><p><b>논술형 2</b> <span class="small">질문에 Because로 답하기 · 대화문 변형 · 5점</span></p><p><b>태민 답</b> <span class="en">he's because family ate out his my birthday</span> <span class="tag t-ng">0점</span></p><p><b>예시 답</b> <span class="en">Because she has to finish her homework (now).</span></p><p>15번 지문 문장(ate out on her birthday)을 가져와 썼고, 질문(왜 아빠를 못 도와주나)과 관계가 없어요. 인정될 여지는 없어요.</p></div></section>
+<section><h2>전체 문항 한눈에 보기</h2>
+<p class="small">노란 칸이 틀린 문항이에요. "태민 / 정답" 순서로 적었어요.</p>
+<table class="stack"><thead><tr><th>번호</th><th>정오</th><th>태민 / 정답</th><th>유형</th><th>출처</th></tr></thead><tbody><tr class=""><td class="n">1</td><td class="ok">O</td><td>④ / ④</td><td>흐름상 어색한 말</td><td>5과 대화문(미술관)</td></tr><tr class="hit"><td class="n">2</td><td class="ng">X</td><td>① / ②</td><td>답할 수 있는 질문</td><td>5과 대화문(미술관)</td></tr><tr class=""><td class="n">3</td><td class="ok">O</td><td>③ / ③</td><td>어법: to부정사·동명사 목적어</td><td>6과 문법</td></tr><tr class=""><td class="n">4</td><td class="ok">O</td><td>④ / ④</td><td>흐름상 어색한 말</td><td>8과 대화문(전자책)</td></tr><tr class="hit"><td class="n">5</td><td class="ng">X</td><td>① / ③</td><td>우리말 → 영어(제안하기)</td><td>8과 대화문(전자책)</td></tr><tr class="hit"><td class="n">6</td><td class="ng">X</td><td>⑤ / ④</td><td>대화 순서 배열</td><td>6과 대화문(플로깅)</td></tr><tr class="hit"><td class="n">7</td><td class="ng">X</td><td>③ / ②</td><td>to부정사 쓰임 구별</td><td>7과 본문·문법</td></tr><tr class="hit"><td class="n">8</td><td class="ng">X</td><td>④ / ①</td><td>답할 수 없는 질문</td><td>7과 본문(영화 만드는 사람들)</td></tr><tr class=""><td class="n">9</td><td class="ok">O</td><td>② / ②</td><td>빈칸(when/about/In fact)</td><td>5과 본문(목격자 진술)</td></tr><tr class=""><td class="n">10</td><td class="ok">O</td><td>⑤ / ⑤</td><td>내용 불일치</td><td>5과 본문</td></tr><tr class="hit"><td class="n">11</td><td class="ng">X</td><td>③ / ①</td><td>영작 어순(There was also ~)</td><td>5과 본문·There is/are</td></tr><tr class=""><td class="n">12</td><td class="ok">O</td><td>⑤ / ⑤</td><td>어색한 대화(요청과 답)</td><td>6과 대화문</td></tr><tr class="hit"><td class="n">13</td><td class="ng">X</td><td>④ / ①</td><td>단어 관계(반의어)</td><td>어휘</td></tr><tr class=""><td class="n">14</td><td class="ok">O</td><td>④ / ④</td><td>제목</td><td>6과 본문(zero-waste)</td></tr><tr class="hit"><td class="n">15</td><td class="ng">X</td><td>④ / ③</td><td>내용 불일치</td><td>6과 본문</td></tr><tr class="hit"><td class="n">16</td><td class="ng">X</td><td>① / ⑤</td><td>표 보고 비교급·최상급</td><td>5과 문법(로봇 표)</td></tr><tr class=""><td class="n">17</td><td class="ok">O</td><td>⑤ / ⑤</td><td>내용 일치</td><td>7과 본문</td></tr><tr class="hit"><td class="n">18</td><td class="ng">X</td><td>① / ②</td><td>빈칸에 적절하지 않은 말</td><td>7과 본문</td></tr><tr class=""><td class="n">19</td><td class="ok">O</td><td>④ / ④</td><td>시간·요일·날짜·날씨 묻고 답하기</td><td>8과 문법 비인칭 it</td></tr><tr class="hit"><td class="n">20</td><td class="ng">X</td><td>① / ⑤</td><td>수여동사 어법</td><td>8과 문법</td></tr><tr class=""><td class="n">21</td><td class="ok">O</td><td>③ / ③</td><td>빈칸(What do you think about ~?)</td><td>8과 대화문(청소 로봇)</td></tr><tr class="hit"><td class="n">22</td><td class="ng">X</td><td>③ / ①</td><td>내용 일치</td><td>8과 대화문(청소 로봇)</td></tr><tr class=""><td class="n">23</td><td class="ok">O</td><td>⑤ / ⑤</td><td>like 쓰임(~처럼)</td><td>7과 대화문</td></tr><tr class="hit"><td class="n">24</td><td class="ng">X</td><td>⑤ / ③</td><td>내용 일치</td><td>7과 대화문(비행기)</td></tr></tbody></table></section>
+<section><h2>선생님 한마디</h2><div class="card">어머님, 태민이 기말고사 보느라 수고 많았어요. 배점이 큰 어법(3번)과 대화 흐름(4번) 문제를 맞혔고, 교과서 본문 내용을 묻는 문제도 여러 개 맞혔어요. 😊<br>틀린 문제는 문법을 문제에 적용하는 부분, 본문 문장을 직접 찾아 확인하지 않고 고른 부분, 서술형 문장 만들기에서 주로 나왔어요. 이번에 아쉬웠던 부분을 중심으로 수업에서 함께 차근차근 살펴볼게요. 집에서는 끝까지 시험 본 것을 많이 칭찬해 주세요!</div></section>
+</main>
+<footer><div class="wrap">엘영어 · 시험지 사진에 표시된 채점을 기준으로 분석했어요.</div></footer>
+</body></html>
